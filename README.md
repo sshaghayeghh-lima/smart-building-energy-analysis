@@ -9,7 +9,7 @@ Knowing this helps with **energy planning**, **shifting usage to cheaper hours**
 ## Data
 - About 4.5 months of data from a low-energy house in Belgium, one row every 10 minutes (~19,700 rows)
 - Temperature and humidity in 9 rooms, appliance and lighting energy use, outside weather
-- Source: L. Candanedo, *Appliances Energy Prediction*, UCI Machine Learning Repository, [doi.org/10.24432/C5VC8G](https://doi.org/10.24432/C5VC8G) (CC BY 4.0). The CSV file is not included here; download it from the link and put `energydata_complete.csv` in this folder.
+- Source: L. Candanedo, *Appliances Energy Prediction*, UCI Machine Learning Repository, [doi.org/10.24432/C5VC8G](https://doi.org/10.24432/C5VC8G) (CC BY 4.0). The data file `energydata_complete.csv` is included in this repository, so the code runs as it is.
 
 ## Key findings
 
